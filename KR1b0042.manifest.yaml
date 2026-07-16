@@ -23,8 +23,8 @@ assets:
   - {seq: 0, filename: KR1b0042_000.yaml, hash: 'sha256:fe4f04220cf505f2b15bfb2f56e9a54ff501df939986f3cb4ad47bbf83c99045'}
   - {seq: 1, filename: KR1b0042_001.yaml, hash: 'sha256:602b2b3ce27ac66641281a25dd5b97044df16366de66608f56e77684fd59e14a'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR1b0042_000.markers.yaml, hash: 'sha256:45f1821cf2eb0f5501534349037704952f6d6197395a3a9a3cd5efcaf8e92698'}
-  - {seq: 1, role: markers, filename: assets/KR1b0042_001.markers.yaml, hash: 'sha256:f48f0b11e553accfd6712296a31e8e024623782dafa5f715396ec3773739202d'}
+  - {seq: 0, role: markers, filename: assets/KR1b0042_000.markers.yaml, hash: 'sha256:0c0574e72df487d90a8aa7f089c81e2b5c44da7b5040429326803b55ff0f388d'}
+  - {seq: 1, role: markers, filename: assets/KR1b0042_001.markers.yaml, hash: 'sha256:4260b28e25a48d08a3a5c5c06f1a8c1da30920d2a13ea50bfc927f9511bc13b6'}
 table_of_contents:
 - ref:
     seq: 0
@@ -46,7 +46,7 @@ table_of_contents:
   label: 尚書注考
   type: section
   level: 1
-hash: sha256:25efc527d360c74239f71e66be75ac585ce915d53d13374508560a5ce152ffd1
+hash: sha256:27cd821bfa7554e32353861fb12799f3367453cc5df2c23eebdb3f9f98e36da3
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
